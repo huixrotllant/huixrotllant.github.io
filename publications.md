@@ -32,6 +32,10 @@ title: Publications
 <h1>Submitted</h1>
 <div class="csl-bib-body">
 <div class="csl-entry" data-csl-entry-id="Moragues2026">
+<div class="csl-right-inline">Fall, A.; Su, Y.; Mossoudonda, K.; Huix-Rotllant, M.; Redon, S.; Vanelle, P.; Broggi, J. <i>Turning potent but stoichiometric Super-Electron Donors into catalytic reducing agents</i>. <b>2026</b>.  </div><br/><br/>
+</div>
+<div class="csl-bib-body">
+<div class="csl-entry" data-csl-entry-id="Moragues2026">
 <div class="csl-right-inline">Eder, I.; Ferré, N.; Huix-Rotllant, M.; <i>Static Electric Field Effects on the Photoisomerisation of a Protonated Schiff Base Model</i>. <b>2026</b>.  DOI: <a href="https://hal.science/hal-05801912" target="_blank">hal-05801912</a> </div><br/><br/>
 </div>
 <div class="csl-bib-body">
