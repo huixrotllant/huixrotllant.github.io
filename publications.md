@@ -43,14 +43,14 @@ title: Publications
 <div class="csl-right-inline">Wang, X.; Park, W.; Mayer, D.; Lever, F.; Cirmi, G.; Di Fraia, M.; Erk, B.; Kuhlmann, M.; Phelps, Z.; Plekan, O.; Pressacco, F.; Schulz, S.; Choi, C. H.; Huix-Rotllant, M.; Gühr, M.<i>Deciphering the internal conversion and triplet formation in thymine via time-resolved multi-center X-ray photoelectron spectroscopy</i>. <b>2026</b>. <!-- DOI: <a href="https://arxiv.org/abs/2610.01419" target="_blank">10.48550/arXiv.2610.01419</a> --> </div><br/><br/>
 </div>
 <div class="csl-bib-body">
-<div class="csl-entry" data-csl-entry-id="Moragues2026">
-<div class="csl-right-inline">Lashakripour, A.; Lee, S.; Huix-Rotllant, M.; Choi, C. H.<i>Quintet Mixed-Reference Spin-Flip TDDFT with a Dressed Kernel for Four-Orbital Strong Correlation</i>. <b>2026</b>. <!-- DOI: <a href="https://doi.org/10.26434/chemrxiv.15003416/v1" target="_blank">10.26434/chemrxiv.15003416</a> --> </div><br/><br/>
-</div>
-<div class="csl-bib-body">
 <div class="csl-entry" data-csl-entry-id="Mazaherifar2026">
 <div class="csl-right-inline">Ismail, I.;  Carniato, S.; Boucly, A.;  <strong>Huix-Rotllant, M.</strong>; Berholts, M.; Betoule, S.; Ceolin, D.; Naves de Brito, A.; Guillemin, R.; Hocine Hafiani, O.; Kabanova, V.;  Marchenko, T.; Muchova, E.; Nordgren, J.; Ohrwall, G.; Püttner, R.; Rubensson, J.-E.; Rue, J.-P.; Sarkar, S.; Soderstrom, J.; Travnikova, O.;  Velasquez, N.; Simon, M.; Bjorneholm, O.<i>From solvation to chelation: Chemically resolved coordination shells in liquids by intermolecular radiative decay</i>. <b>2026</b>. <!-- DOI: <a href="https://doi.org/10.26434/chemrxiv.15003416/v1" target="_blank">10.26434/chemrxiv.15003416</a> --> </div><br/><br/>
 </div>
 <h1>Accepted</h1>
+<div class="csl-bib-body">
+<div class="csl-entry" data-csl-entry-id="Moragues2026">
+<div class="csl-right-inline">Lashakripour, A.; Lee, S.; Huix-Rotllant, M.; Choi, C. H.<i>Quintet Mixed-Reference Spin-Flip TDDFT with a Dressed Kernel for Four-Orbital Strong Correlation</i>. J. Chem. Theory Comput., <b>2026</b>. DOI: <a href="https://doi.org/10.1021/acs.jctc.6c01729" target="_blank">10.1021/acs.jctc.6c01729</a> </div><br/><br/>
+</div>
 <div class="csl-bib-body">
 <div class="csl-entry" data-csl-entry-id="Moragues2026">
 <div class="csl-right-inline">Moragues, A.;  Jingeot, L.; Nguyen, C.; Spitz, C.; Berge-Lefranc, D.; <strong>Huix-Rotllant, M.</strong>; Pietri, S.; Stocker, P.<i>Selective fluorescence turn-on detection of methylglyoxal using N-substituted NBD derivatives</i>. Analytical Biochemistry <b>2026</b>. DOI: <a href="https://doi.org/10.1016/j.ab.2026.116242" target="_blank">10.1016/j.ab.2026.116242</a> </div><br/><br/>
