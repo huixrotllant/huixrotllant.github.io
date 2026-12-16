@@ -1,1 +1,55 @@
+---
+layout: default
+title: Publications
+---
 
+{% comment %}
+  This page is generated from _bibliography/publications.bib.
+  Edit the .bib file only; _scripts/bib2yml.py turns it into _data/publications.yml
+  (run automatically by .github/workflows/pages.yml on every push).
+{% endcomment %}
+
+<p class="pub-intro">
+  Full list also on
+  <a href="https://hal.science/search/index/?q=%22Huix-Rotllant%22" target="_blank" rel="noopener">HAL</a>,
+  <a href="https://orcid.org/0000-0002-2131-7328" target="_blank" rel="noopener">ORCID</a> and
+  <a href="https://scholar.google.com/citations?user=4-Y_V40AAAAJ" target="_blank" rel="noopener">Google Scholar</a>.
+  Open-access versions are linked under each reference.
+</p>
+
+{% assign sections = "submitted:Submitted|articles:Articles|chapters:Book chapters|books:Edited books" | split: "|" %}
+{% for s in sections %}
+  {% assign parts = s | split: ":" %}
+  {% assign list = site.data.publications[parts[0]] %}
+  {% if list and list.size > 0 %}
+<h2>{{ parts[1] }}</h2>
+<ol class="pub-list" reversed>
+  {% for p in list %}
+  <li class="pub" value="{{ p.num }}">
+    <span class="pub-num">{{ p.num }}</span>
+    <div class="pub-body">
+      {% if p.authors %}<span class="pub-authors">{% for a in p.authors %}{% if a.me %}<strong>{{ a.name }}</strong>{% else %}{{ a.name }}{% endif %}{% unless forloop.last %}; {% endunless %}{% endfor %}</span>{% endif %}
+      <span class="pub-title">{{ p.title }}.</span>
+      <span class="pub-venue">
+        {% if parts[0] == "chapters" %}In {% if p.editors %}{% for a in p.editors %}{{ a.name }}{% unless forloop.last %}, {% endunless %}{% endfor %} (Eds.), {% endif %}<i>{{ p.venue }}</i>{% if p.series %} ({{ p.series }}){% endif %}{% if p.publisher %}; {{ p.publisher }}{% endif %}{% if p.pages %}, pp. {{ p.pages }}{% endif %}, {{ p.year }}.
+        {% elsif parts[0] == "books" %}{% for a in p.editors %}{% if a.me %}<strong>{{ a.name }}</strong>{% else %}{{ a.name }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %} (Eds.){% if p.publisher %}; {{ p.publisher }}{% endif %}, {{ p.year }}.
+        {% elsif p.venue %}<i>{{ p.venue }}</i>{% if p.volume %} <b>{{ p.volume }}</b>{% endif %}{% if p.pages %}, {{ p.pages }}{% endif %} ({{ p.year }}).
+        {% else %}{{ p.year }}.{% endif %}
+      </span>
+      {% if p.doi or p.hal or p.arxiv or p.chemrxiv or p.pdf or p.code or p.url %}
+      <span class="pub-links">
+        {% if p.doi %}<a href="https://doi.org/{{ p.doi }}" target="_blank" rel="noopener">DOI</a>{% endif %}
+        {% if p.hal %}<a class="oa" href="https://hal.science/{{ p.hal }}" target="_blank" rel="noopener">HAL</a>{% endif %}
+        {% if p.arxiv %}<a class="oa" href="https://arxiv.org/abs/{{ p.arxiv }}" target="_blank" rel="noopener">arXiv</a>{% endif %}
+        {% if p.chemrxiv %}{% if p.chemrxiv contains "http" %}{% assign cx = p.chemrxiv %}{% else %}{% assign cx = "https://doi.org/" | append: p.chemrxiv %}{% endif %}<a class="oa" href="{{ cx }}" target="_blank" rel="noopener">ChemRxiv</a>{% endif %}
+        {% if p.pdf %}<a class="oa" href="{{ p.pdf | relative_url }}" target="_blank" rel="noopener">PDF</a>{% endif %}
+        {% if p.code %}<a href="{{ p.code }}" target="_blank" rel="noopener">Code</a>{% endif %}
+        {% if p.url and p.doi == nil %}<a href="{{ p.url }}" target="_blank" rel="noopener">Publisher</a>{% endif %}
+      </span>
+      {% endif %}
+    </div>
+  </li>
+  {% endfor %}
+</ol>
+  {% endif %}
+{% endfor %}
