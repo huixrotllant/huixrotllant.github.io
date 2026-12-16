@@ -1,5 +1,6 @@
 ---
-title: Biography
+layout: default
+title: Publications
 ---
 
 <head>
