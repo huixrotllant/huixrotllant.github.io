@@ -6,7 +6,7 @@ title: Research
 .page-header {
   color: #000;
   text-align: center;
-  background-image: url("./images/header.png");
+  background-image: url("./images/header.jpg");
   background-repeat: no-repeat;
   background-size: cover;
   margin: 0 auto;
