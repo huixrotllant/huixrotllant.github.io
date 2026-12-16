@@ -3,7 +3,7 @@ layout: default
 title: Software
 ---
 
-<div class="construction-card">
+<div class="research-banner">
   <h1>Under construction</h1>
   <p>Stay tuned!</p>
 </div>
