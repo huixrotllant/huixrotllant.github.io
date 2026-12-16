@@ -7,9 +7,9 @@ title: Huix-Rotllant Research Group
 
 <h2>Computational Photochemistry and Excited-State Dynamics</h2>
 
-<p>
+<div class="research-banner">
 We develop theoretical and computational methods to investigate the photochemistry of molecular systems in complex environments. Our research combines electronic-structure theory, nonadiabatic dynamics, spectroscopy, and multiscale QM/MM approaches to understand how molecules absorb light, transfer energy, and undergo chemical transformations.
-</p>
+</div>
 
 </section>
 
