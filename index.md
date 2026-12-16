@@ -1,3 +1,8 @@
+---
+layout: default
+title: Huix-Rotllant Research Group
+---
+
 <section class="intro">
 
 <h2>Computational Photochemistry and Excited-State Dynamics</h2>
