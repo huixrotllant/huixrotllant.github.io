@@ -1,3 +1,9 @@
+---
+layout: default
+title: Huix-Rotllant Research Group
+---
+
+
 <section class="news">
 
 <h2>Older News</h2>
