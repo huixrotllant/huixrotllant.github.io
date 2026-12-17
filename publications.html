@@ -87,14 +87,14 @@ title: Publications
         {% elsif p.venue %}<i>{{ p.venue }}</i>{% if p.volume %} <b>{{ p.volume }}</b>{% endif %}{% if p.pages %}, {{ p.pages }}{% endif %} ({{ p.year }}).
         {% else %}{{ p.year }}.{% endif %}
       </span>
-      {% if p.doi or p.hal or p.arxiv or p.chemrxiv or p.pdf or p.code or p.url or p.correction %}
+      {% if p.doi or p.hal or p.arxiv or p.chemrxiv or p.pdf or p.code or p.url or p.erratum %}
       <span class="pub-links">
         {% if p.doi %}<a href="https://doi.org/{{ p.doi }}" target="_blank" rel="noopener">DOI</a>{% endif %}
         {% if p.hal %}<a class="oa" href="https://hal.science/{{ p.hal }}" target="_blank" rel="noopener">HAL</a>{% endif %}
         {% if p.arxiv %}<a class="oa" href="https://arxiv.org/abs/{{ p.arxiv }}" target="_blank" rel="noopener">arXiv</a>{% endif %}
         {% if p.chemrxiv %}{% if p.chemrxiv contains "http" %}{% assign cx = p.chemrxiv %}{% else %}{% assign cx = "https://doi.org/" | append: p.chemrxiv %}{% endif %}<a class="oa" href="{{ cx }}" target="_blank" rel="noopener">ChemRxiv</a>{% endif %}
         {% if p.pdf %}<a class="oa" href="{{ p.pdf | relative_url }}" target="_blank" rel="noopener">PDF</a>{% endif %}
-        {% if p.correction %}<a href="https://doi.org/{{ p.correction }}" target="_blank" rel="noopener">Correction</a>{% endif %}
+        {% if p.erratum %}<a href="https://doi.org/{{ p.erratum }}" target="_blank" rel="noopener">Erratum</a>{% endif %}
         {% if p.code %}<a href="{{ p.code }}" target="_blank" rel="noopener">Code</a>{% endif %}
         {% if p.url and p.doi == nil %}<a href="{{ p.url }}" target="_blank" rel="noopener">Publisher</a>{% endif %}
       </span>
