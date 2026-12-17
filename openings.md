@@ -35,7 +35,7 @@ Candidates with a scholarship from their home country or a joint-supervision agr
 <p>
 We support applications to the Marie Skłodowska-Curie
 <a href="https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships" target="_blank" rel="noopener">Postdoctoral Fellowships</a>
-(call usually closing in September) and to other individual fellowships.
+(call open in April) and to other individual fellowships.
 Postdoc positions funded by our projects are announced on this page.
 </p>
 
