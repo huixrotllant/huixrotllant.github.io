@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Oral Presentation by Isabel Eder in Themosia conference"
+title: "Isabel Eder gives an oral presentation at the ThéMoSiA conference"
 date: 2026-07-08
 image: "/images/news/isabel-themosia.jpg"
 ---

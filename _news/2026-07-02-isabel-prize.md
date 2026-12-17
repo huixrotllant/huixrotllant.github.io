@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Award for best Oral Presentation in the Doctoral School day to Isabel Eder"
+title: "Isabel Eder wins the best oral presentation award at the ED 250 doctoral day"
 date: 2026-07-02
 image: "/images/news/isabel-prize.jpg"
 ---
