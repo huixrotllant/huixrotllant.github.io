@@ -14,7 +14,7 @@ Fields used (all optional except title/year):
   chemrxiv = {10.26434/chemrxiv-...}  ChemRxiv DOI (or full URL)
   pdf      = {papers/2025-foo.pdf}    file in the repo
   code     = {https://github.com/...} code or data
-  correction = {10.xxxx/...}          DOI of a published correction/erratum
+  erratum  = {10.xxxx/...}             DOI of a published erratum (also accepted: correction)
   status   = {submitted}              listed under "Submitted"
   nohal    = {true}                   skip the automatic HAL lookup
 Entry types: @article, @incollection / @inbook (chapters), @book (edited books).
@@ -176,7 +176,7 @@ def main():
                 "chemrxiv": e.get("chemrxiv", ""),
                 "pdf": e.get("pdf", ""),
                 "code": e.get("code", ""),
-                "correction": e.get("correction", ""),
+                "erratum": e.get("erratum") or e.get("correction", ""),
                 "url": e.get("url", ""),
                 "isbn": e.get("isbn", ""),
             }
