@@ -24,6 +24,7 @@ title: Huix-Rotllant Research Group
   white-space: nowrap;
 }
 .news-compact .headline { color: var(--ink, #17212b); }
+.news-compact .headline:hover { color: var(--accent, #1f5c70); text-decoration: underline; text-underline-offset: 2px; }
 .news-more { margin-top: 1rem; font-size: 0.95rem; font-weight: 600; }
 @media (max-width: 860px) {
   .news-compact li { flex-direction: column; gap: 0.1rem; }
@@ -49,7 +50,7 @@ We develop theoretical and computational methods to investigate the photochemist
 {% assign shown = 0 %}
 <ul class="news-compact">
 {% for item in news %}{% if item.home != false and shown < 5 %}{% assign shown = shown | plus: 1 %}
-  <li><span class="date">{{ item.date | date: "%-d %b %Y" }}</span><span class="headline">{{ item.title }}</span></li>
+  <li><span class="date">{{ item.date | date: "%-d %b %Y" }}</span><a class="headline" href="{{ '/news.html' | relative_url }}#{{ item.title | slugify }}">{{ item.title }}</a></li>
 {% endif %}{% endfor %}
 </ul>
 
