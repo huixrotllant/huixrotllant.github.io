@@ -3,7 +3,31 @@ layout: default
 title: People
 ---
 
-<h1>Current members</h1>
+<style>
+.alumni-table { width: 100%; border-collapse: collapse; margin: 0 0 1.5rem; }
+.alumni-table td {
+  padding: 0.55rem 1rem 0.55rem 0;
+  border-top: 1px solid var(--rule, #e3e7eb);
+  vertical-align: baseline;
+  text-align: left;
+  -webkit-hyphens: manual; hyphens: manual;
+}
+.alumni-table tr:first-child td { border-top: 0; }
+.alumni-table .who { width: 34%; color: var(--ink, #17212b); font-weight: 600; }
+.alumni-table .when { width: 14%; color: var(--muted, #6b7480); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.alumni-table .now { color: var(--text, #36414c); }
+.alumni-table .role { display: block; font-weight: 400; color: var(--muted, #6b7480); font-size: 0.9rem; }
+.main-content h3.alumni-group { margin: 1.75rem 0 0.4rem; font-size: 1rem; color: var(--muted, #6b7480); font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; }
+.students-list { columns: 2; column-gap: 2.5rem; padding: 0; list-style: none; margin: 0; }
+.students-list li { margin: 0 0 0.35rem; break-inside: avoid; text-align: left; }
+.students-list .when { color: var(--muted, #6b7480); }
+@media (max-width: 860px) {
+  .alumni-table .who, .alumni-table .when { width: auto; }
+  .students-list { columns: 1; }
+}
+</style>
+
+<h2>Current members</h2>
 
 <div class="people-grid">
   {% assign people = site.people | sort: "order" %}
@@ -41,26 +65,34 @@ title: People
   {% endfor %}
 </div>
 
-<h1>Alumni</h1>
-<ul class="alumni-list">
-  <li>Tiana Marie, L3 internship, 2026</li>
-  <li>Amel Castillo, L3 internship, 2026</li>
-  <li>Omar Guireev, L3 internship, 2026</li>
-  <li>Amine Belhadj-Belziane, M2 internship, 2026</li>
-  <li>Simone Bonfrate, Post-Doctoral fellow, 2024-2025</li>
-  <li>Renato Dias da Cunha, Post-Doctoral fellow, 2025-2026</li>
-  <li>Abdul Qadeer, M2 internship, 2025</li>
-  <li>Anis Abdelbari, M2 internship, 2025</li>
-  <li>Woojin Park, PhD exchange student, 2023-2024</li>
-  <li>Thomas Fay, Post-doctoral fellow, 2023-2025</li>
-  <li>Simone Bonfrate, PhD student, 2021-2024</li>
-  <li>Darío Barreiro-Lage, Post-Doctoral fellow, 2024</li>
-  <li>Marc Alías-Rodríguez, Post-Doctoral fellow, 2022-2024</li>
-  <li>Omar Guireev, L2 internship, 2024</li>
-  <li>Dulce Trejo, M1 internship, 2024</li>
-  <li>Gustavo Adolfo Cardenas, Post-Doctoral fellow, 2023-2023</li>
-  <li>Swarnendu Bhattacharyya, Post-Doctoral fellow, 2021-2023</li>
-  <li>Johanna Guazelli, 2nd year Bachelor internship, 2020</li>
-  <li>Karno Schwinn, PhD student, 2018-2020</li>
-  <li>Padmabati Mondal, Post-Doctoral fellow, 2018-2018</li>
+{% assign a = site.data.alumni %}
+
+<h2>Visiting researchers</h2>
+<table class="alumni-table">
+{% for p in a.visitors %}
+  <tr><td class="who">{{ p.name }}<span class="role">{{ p.role }}</span></td><td class="when">{{ p.years }}</td><td class="now">{% if p.now %}Now: {% if p.url %}<a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.now }}</a>{% else %}{{ p.now }}{% endif %}{% endif %}</td></tr>
+{% endfor %}
+</table>
+
+<h2>Alumni</h2>
+
+<h3 class="alumni-group">PhD students</h3>
+<table class="alumni-table">
+{% for p in a.phd %}
+  <tr><td class="who">{{ p.name }}</td><td class="when">{{ p.years }}</td><td class="now">{% if p.now %}Now: {% if p.url %}<a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.now }}</a>{% else %}{{ p.now }}{% endif %}{% endif %}</td></tr>
+{% endfor %}
+</table>
+
+<h3 class="alumni-group">Postdocs</h3>
+<table class="alumni-table">
+{% for p in a.postdocs %}
+  <tr><td class="who">{{ p.name }}</td><td class="when">{{ p.years }}</td><td class="now">{% if p.now %}Now: {% if p.url %}<a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.now }}</a>{% else %}{{ p.now }}{% endif %}{% endif %}</td></tr>
+{% endfor %}
+</table>
+
+<h3 class="alumni-group">Master's and Bachelor's interns</h3>
+<ul class="students-list">
+{% for p in a.students %}
+  <li>{{ p.name }} <span class="when">· {{ p.level }}, {{ p.years }}</span></li>
+{% endfor %}
 </ul>
