@@ -1,0 +1,82 @@
+# Former group members, shown on people.html. Newest first within each group.
+# Dates follow the CV of the CNRS dossier (December 2026).
+# 'now' is given only for permanent or tenure-track positions, which rarely change.
+# Add it when someone gets such a position, e.g.:  now: Faculty, University of X, Country
+# Optional: url: https://...  (their group or profile page; the position becomes a link)
+
+phd:
+  - name: Simone Bonfrate
+    years: 2022–2025
+  - name: Karno Schwinn
+    years: 2017–2020
+
+postdocs:
+  - name: Renato Dias da Cunha
+    years: 2025–2026
+    now: Faculty, Federal University of ABC (UFABC), Brazil
+    url: https://www.researchgate.net/profile/Renato-Dias-Da-Cunha
+  - name: Simone Bonfrate
+    years: 2025
+  - name: Thomas Fay
+    years: 2024–2025
+    now: Faculty, UCLA, USA
+    url: https://faygroupucla.github.io
+  - name: Darío Barreiro-Lage
+    years: 2024
+  - name: Gustavo Adolfo Cárdenas
+    years: 2023
+  - name: Marc Alías-Rodríguez
+    years: 2021–2022
+    now: Faculty, Universitat Rovira i Virgili, Spain
+    url: https://quantumchemistry.recerca.urv.cat/en/people/alias/
+  - name: Swarnendu Bhattacharyya
+    years: 2020–2022
+  - name: Padmabati Mondal
+    years: 2017
+    now: Faculty, IISER Tirupati, India
+    url: https://pmlabiisert.github.io/ESMSCCG/
+
+# Visiting researchers (professors and PhD students), newest first.
+# To add later (dates to confirm): Utkarsh Singh, visiting PhD student (JNCASR, Raman-Charpak), 2027.
+visitors:
+  - name: Prof. Cheol Ho Choi
+    role: Visiting professor (Kyungpook National University)
+    years: 2024 and 2027
+    url: https://research.knu.ac.kr/en/persons/cheol-ho-choi
+  - name: Woojin Park
+    role: Visiting PhD student (Kyungpook National University)
+    years: 2024–2025
+  - name: Seunghoon Lee
+    role: Visiting PhD student (Kyungpook National University)
+    years: 2019
+    now: Faculty, Seoul National University, South Korea
+    url: https://sites.google.com/view/snu-qchem-lab-eng
+
+students:
+  - name: Tiana Marie
+    level: L3
+    years: 2026
+  - name: Amel Castillo
+    level: L3
+    years: 2026
+  - name: Omar Guireev
+    level: L3
+    years: 2026
+  - name: Amine Belhadj-Benziane
+    level: M2
+    years: 2026
+  - name: Abdul Qadeer
+    level: M2
+    years: 2025
+  - name: Anis Abdelbari
+    level: M2
+    years: 2025
+  - name: Dulce Trejo
+    level: M1
+    years: 2024
+  - name: Joanna Guazelli
+    level: L3
+    years: 2023
+  - name: Omar Guireev
+    level: L2
+    years: 2023
